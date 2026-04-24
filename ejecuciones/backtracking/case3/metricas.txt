@@ -1,0 +1,12 @@
+RESUMEN FINAL
+----------------------------------------
+Mejor Costo: 1475.0
+Tiempo total (s): 126.11
+
+METRICAS DE BUSQUEDA
+----------------------------------------
+Nodos explorados: 10925225
+Soluciones factibles: 10905546
+es_factible = True: 10925224
+es_factible = False: 3865979
+----------------------------------------
