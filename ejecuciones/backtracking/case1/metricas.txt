@@ -1,12 +1,26 @@
-RESUMEN FINAL
+BACKTRACKING
 ----------------------------------------
-Mejor Costo: 3010.0
-Tiempo total (s): 130.67
+Mejor Costo: 2510.0
 
-METRICAS DE BUSQUEDA
-----------------------------------------
-Nodos explorados: 29594963
-Soluciones factibles: 29576627
-es_factible = True: 29594962
-es_factible = False: 86514
-----------------------------------------
+Pista 1:
+  [T=84] Avion 3
+  [T=92] Avion 4
+  [T=100] Avion 5
+  [T=108] Avion 6
+  [T=116] Avion 8
+  [T=124] Avion 7
+  [T=132] Avion 9
+  [T=140] Avion 10
+  [T=155] Avion 1
+  [T=170] Avion 14
+  [T=178] Avion 13
+  [T=193] Avion 2
+  [T=313] Avion 12
+  [T=339] Avion 11
+  [T=342] Avion 15
+
+METRICAS
+Nodos explorados: 23920959
+Soluciones factibles: 23875974
+es_factible = True: 23920958
+es_factible = False: 365330

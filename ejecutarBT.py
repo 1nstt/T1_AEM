@@ -5,6 +5,7 @@ from clases.algoritmo_backtracking import backtracking_cronologico
 
 def run():
     carpeta = "casos"
+    num_pistas = 1   
 
     archivos = sorted([
         f for f in os.listdir(carpeta)
@@ -26,7 +27,8 @@ def run():
         resultado, metricas = backtracking_cronologico(
             prob,
             tiempo_limite_seg=120,
-            nombre_caso=nombre_caso
+            nombre_caso=nombre_caso,
+            num_pistas=num_pistas
         )
 
         end_time = time.time()

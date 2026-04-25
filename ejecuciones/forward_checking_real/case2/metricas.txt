@@ -1,0 +1,34 @@
+FORWARD CHECKING REAL
+----------------------------------------
+Mejor Costo: 6010.0
+Nodos explorados: 9612
+Soluciones factibles: 9577
+es_factible = True: 9611
+es_factible = False: 0
+Podas FC (dominios vaciados): 0
+Valores eliminados por FC: 199
+
+PLAN
+----------------------------------------
+Pista 1:
+  [T=75] Avion 1
+  [T=95] Avion 6
+  [T=103] Avion 8
+  [T=111] Avion 4
+  [T=119] Avion 12
+  [T=127] Avion 10
+  [T=135] Avion 9
+  [T=143] Avion 11
+  [T=158] Avion 3
+  [T=173] Avion 19
+  [T=181] Avion 20
+  [T=196] Avion 2
+  [T=199] Avion 7
+  [T=202] Avion 5
+  [T=214] Avion 15
+  [T=237] Avion 18
+  [T=250] Avion 14
+  [T=261] Avion 13
+  [T=283] Avion 17
+  [T=409] Avion 16
+
